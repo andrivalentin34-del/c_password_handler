@@ -1,10 +1,10 @@
 # c_password_handler
-Of course. Here’s a more efficient and professional way to describe your project for a GitHub README file, explaining what it does and how it works, while also acknowledging its "work in progress" status.
+
 
 C Password Checker & Hasher
 A command-line tool written in C for evaluating password strength and generating secure hashes with Argon2.
 
-Note: This project is a work in progress. The core functionality is in place, but future enhancements are planned.
+Note: This project is a work in progress. 
 
 What It Does
 This utility provides a simple, interactive way to handle two fundamental password security tasks:
@@ -14,9 +14,7 @@ This utility provides a simple, interactive way to handle two fundamental passwo
 🔒 Secure Hashing: It generates a cryptographically secure hash of the password using the Argon2i algorithm. The output is a single string containing the salt, the hash, and all necessary parameters, ready to be stored safely in a database.
 
 How It Works
-The tool is built with a focus on modern security standards.
 
-Strength Checking
 The strength checker performs a basic analysis by scoring the password based on:
 
 Length: More points are awarded for passwords longer than 8 and 12 characters.
@@ -34,7 +32,7 @@ Special characters (!@#$%^&*, etc.)
 The final score determines the password's rating.
 
 Password Hashing with Argon2
-For hashing, this tool uses libargon2, the reference implementation of the Argon2 algorithm, which won the Password Hashing Competition.
+For hashing, this tool uses libargon2, the reference implementation of the Argon2 algorithm.
 
 Here’s the process:
 
